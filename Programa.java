@@ -1,3 +1,7 @@
+/**
+ * Programa.java
+ * @author: Sergio Seller
+ **/
 import java.util.Scanner;
 
 public class Programa {
