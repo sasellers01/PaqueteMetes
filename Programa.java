@@ -21,6 +21,10 @@ public class Programa {
 					registroEnvios();
 					break;
 				
+				case "3":
+					enviar();
+					break;
+				
 				case "X":
 				case "x":
 					repetirMenu = false;
@@ -39,6 +43,7 @@ public class Programa {
 		System.out.println(" MENÚ ");
 		System.out.println("\t1. Registrar Envío.");
 		System.out.println("\t2. Registro de Envíos.");
+		System.out.println("\t3. Realizar Envío.");
 		System.out.println("\tX. Salir.");
 		System.out.print("\tOpción: ");
 		return teclado.nextLine();
@@ -68,5 +73,9 @@ public class Programa {
 		for (i = 0; i < envios.length; i++) {
 			System.out.println("Envío Nº: " + envios[i] + " , precio: " + );
 		}
+	}
+	
+	public static void enviar() {
+		
 	}
 }
