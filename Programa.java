@@ -1,6 +1,6 @@
 /**
  * Programa.java
- * @author: Linus Torvalds
+ * @author: Sergio Seller
  **/
 import java.util.Scanner;
 
